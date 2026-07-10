@@ -173,8 +173,8 @@ TwinEvidencePackage:
 2. Run the interview on one real human (with consent and privacy controls)
 3. Manually produce a first Twin Profile from the Evidence Package
 4. Test the Architecture Review Agent against the human's own review of the same proposal
-5. Evaluate with a peer using the criteria in [docs/05-mvp-plan.md](../docs/05-mvp-plan.md)
+5. Evaluate with a peer using the criteria in [MVP Plan](/docs/mvp-plan)
 
 ---
 
-*See also: [MVP Plan](../docs/05-mvp-plan.md) | [Twin Object Model](../docs/03-twin-object-model.md)*
+*See also: [MVP Plan](/docs/mvp-plan) | [Twin Object Model](/docs/twin-object-model)*

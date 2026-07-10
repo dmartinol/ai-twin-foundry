@@ -1,0 +1,246 @@
+/* Full-viewport stage with theme-aware background */
+.stage {
+  position: relative;
+  height: calc(100vh - var(--ifm-navbar-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--manifesto-bg);
+  overflow: hidden;
+}
+
+/* Subtle background grid */
+.stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--manifesto-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--manifesto-grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+}
+
+/* Centered card */
+.card {
+  position: relative;
+  width: min(680px, 88vw);
+  border: 1px solid var(--manifesto-card-border);
+  border-radius: 16px;
+  padding: 3.5rem 4rem;
+  background: var(--manifesto-card-bg);
+  backdrop-filter: blur(4px);
+  box-shadow: var(--manifesto-card-shadow);
+  color: var(--manifesto-text);
+}
+
+/* Slide container inside card */
+.slideTrack {
+  position: relative;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  pointer-events: none;
+}
+
+.slide.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Slide content */
+.slideContent {
+  width: 100%;
+  font-size: 1.1rem;
+  line-height: 1.85;
+  font-family: var(--ifm-font-family-base);
+  color: var(--manifesto-text);
+}
+
+.slideContent p { margin-bottom: 1rem; }
+
+.large {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--manifesto-text-title);
+  margin-bottom: 1.5rem !important;
+}
+
+.label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--manifesto-text-dim);
+  margin-bottom: 1.4rem !important;
+}
+
+.emphasis {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--manifesto-text-title);
+  margin-top: 1.5rem !important;
+}
+
+.note {
+  margin-top: 1.2rem !important;
+  font-size: 0.85rem;
+  color: var(--manifesto-text-dim);
+  line-height: 1.6;
+}
+
+/* Values table */
+.values {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0.5rem;
+}
+
+.values td {
+  padding: 0.4rem 0.5rem;
+  border: none;
+  font-size: 1rem;
+}
+
+.values td:first-child {
+  width: 44%;
+  text-align: right;
+  color: var(--manifesto-text-title);
+  font-weight: 600;
+}
+
+.over {
+  width: 12%;
+  text-align: center;
+  color: var(--manifesto-text-dim);
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+.values td:last-child {
+  width: 44%;
+  color: var(--manifesto-text-muted);
+}
+
+/* Beliefs list */
+.beliefs {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.beliefs li {
+  padding: 0.45rem 0 0.45rem 1.5rem;
+  position: relative;
+  border-bottom: 1px solid var(--manifesto-separator);
+  color: var(--manifesto-text);
+}
+
+.beliefs li:last-child { border-bottom: none; }
+
+.beliefs li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--ifm-color-primary);
+}
+
+/* Refrain */
+.refrain {
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 2.1;
+  color: var(--manifesto-text-title);
+  margin-bottom: 0.4rem !important;
+}
+
+/* CTA buttons */
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+}
+
+/* Card navigation row */
+.cardNav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--manifesto-nav-border);
+}
+
+/* Dot indicators */
+.dots {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--manifesto-dot);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.dotActive {
+  background: var(--ifm-color-primary);
+  transform: scale(1.4);
+}
+
+/* Arrow buttons inside card nav */
+.navArrows {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.arrow {
+  background: none;
+  border: 1px solid var(--manifesto-arrow-border);
+  color: var(--manifesto-arrow-color);
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.arrow:hover:not(:disabled) {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.arrow:disabled {
+  opacity: 0.2;
+  cursor: default;
+}
+
+/* Slide counter */
+.counter {
+  font-size: 0.7rem;
+  color: var(--manifesto-text-dim);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}

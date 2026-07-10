@@ -90,4 +90,4 @@ This MVP is a research experiment. There is no deadline. Progress is driven by w
 
 ---
 
-*See also: [The Interview Skill Experiment](../experiments/twin-interview-skill.md) | [Open Questions](07-open-questions.md)*
+*See also: [The Interview Skill Experiment](/experiments/twin-interview-skill) | [Open Questions](07-open-questions.md)*

@@ -1,0 +1,60 @@
+:root {
+  /* Manifesto slide theme — light */
+  --manifesto-bg: radial-gradient(ellipse at 50% 40%, #eef2ff 0%, #e4e8f5 70%);
+  --manifesto-grid: rgba(74, 158, 255, 0.06);
+  --manifesto-card-bg: rgba(255, 255, 255, 0.7);
+  --manifesto-card-border: rgba(0, 0, 0, 0.09);
+  --manifesto-card-shadow: 0 0 80px rgba(74, 158, 255, 0.05), 0 24px 64px rgba(0, 0, 0, 0.08);
+  --manifesto-text: #111827;
+  --manifesto-text-title: #0a0f1e;
+  --manifesto-text-muted: rgba(0, 0, 0, 0.45);
+  --manifesto-text-dim: rgba(0, 0, 0, 0.28);
+  --manifesto-separator: rgba(0, 0, 0, 0.07);
+  --manifesto-nav-border: rgba(0, 0, 0, 0.08);
+  --manifesto-dot: rgba(0, 0, 0, 0.18);
+  --manifesto-arrow-border: rgba(0, 0, 0, 0.15);
+  --manifesto-arrow-color: rgba(0, 0, 0, 0.45);
+
+  --ifm-color-primary: #4a9eff;
+  --ifm-color-primary-dark: #2189ff;
+  --ifm-color-primary-darker: #1180ff;
+  --ifm-color-primary-darkest: #006ae6;
+  --ifm-color-primary-light: #73b3ff;
+  --ifm-color-primary-lighter: #83bbff;
+  --ifm-color-primary-lightest: #b5d4ff;
+  --ifm-font-family-base: 'Georgia', serif;
+  --ifm-font-family-monospace: 'JetBrains Mono', 'Fira Code', monospace;
+  --ifm-code-font-size: 90%;
+}
+
+[data-theme='dark'] {
+  /* Manifesto slide theme — dark */
+  --manifesto-bg: radial-gradient(ellipse at 50% 40%, #1c2340 0%, #0d1117 70%);
+  --manifesto-grid: rgba(74, 158, 255, 0.03);
+  --manifesto-card-bg: rgba(255, 255, 255, 0.03);
+  --manifesto-card-border: rgba(255, 255, 255, 0.1);
+  --manifesto-card-shadow: 0 0 80px rgba(74, 158, 255, 0.06), 0 24px 64px rgba(0, 0, 0, 0.5);
+  --manifesto-text: #d8dce8;
+  --manifesto-text-title: #ffffff;
+  --manifesto-text-muted: rgba(255, 255, 255, 0.45);
+  --manifesto-text-dim: rgba(255, 255, 255, 0.25);
+  --manifesto-separator: rgba(255, 255, 255, 0.06);
+  --manifesto-nav-border: rgba(255, 255, 255, 0.07);
+  --manifesto-dot: rgba(255, 255, 255, 0.2);
+  --manifesto-arrow-border: rgba(255, 255, 255, 0.15);
+  --manifesto-arrow-color: rgba(255, 255, 255, 0.5);
+
+  --ifm-color-primary: #73b3ff;
+  --ifm-background-color: #0f1117;
+  --ifm-navbar-background-color: #0f1117;
+  --ifm-footer-background-color: #0a0c10;
+}
+
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+article h1, article h2, article h3 {
+  font-family: var(--ifm-font-family-base);
+}

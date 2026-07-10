@@ -64,4 +64,4 @@ This is speculative. The mechanisms are undesigned. But the principle is a load-
 
 ---
 
-*See also: [Open Questions](07-open-questions.md) | [Manifesto](../MANIFESTO.md)*
+*See also: [Open Questions](07-open-questions.md) | [Manifesto](/)*

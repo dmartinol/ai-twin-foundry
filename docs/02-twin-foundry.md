@@ -55,7 +55,7 @@ The Foundry is not the Twin. It is the process that creates and maintains the Tw
 
 ## Current Status
 
-The Foundry is in its earliest experimental phase. The first artifact being built is the **interview skill** — a structured conversation that guides the evidence ingestion step. See [experiments/twin-interview-skill.md](../experiments/twin-interview-skill.md).
+The Foundry is in its earliest experimental phase. The first artifact being built is the **interview skill** — a structured conversation that guides the evidence ingestion step. See [experiments/twin-interview-skill.md](/experiments/twin-interview-skill).
 
 ---
 
